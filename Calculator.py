@@ -262,4 +262,4 @@ class Calculator(tk.Tk):
 
 if __name__ == "__main__":
     app = Calculator()
-    app.mainloop()
+    app.mainloop() 
